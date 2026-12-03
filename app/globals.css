@@ -2,10 +2,10 @@
 
 :root {
   /* Primitive Tokens */
-  --brand-obsidian: #0A0A0A;
-  --brand-graphite: #18181B;
-  --brand-off-white: #F4F2ED;
-  --brand-lime: #D4FF00;
+  --brand-obsidian: #0a0a0a;
+  --brand-graphite: #18181b;
+  --brand-off-white: #f4f2ed;
+  --brand-lime: #d4ff00;
 
   /* Semantic Tokens */
   --background: var(--brand-obsidian);

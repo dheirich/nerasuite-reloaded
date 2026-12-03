@@ -12,18 +12,18 @@ NeraSuite requires a maintainable, modular and scalable application architecture
 
 The application uses a root-based directory structure with clear separation of responsibilities.
 
-| Directory | Responsibility |
-|---|---|
-| `app/` | Routing, pages and layouts |
-| `components/` | Presentation components |
-| `config/` | Application configuration |
-| `features/` | Domain-specific functionality |
-| `lib/` | Shared utilities |
-| `messages/` | Translation resources |
-| `types/` | Shared TypeScript definitions |
-| `public/` | Static assets |
-| `docs/` | Technical documentation |
-| `saves/` | Design resources |
+| Directory     | Responsibility                |
+| ------------- | ----------------------------- |
+| `app/`        | Routing, pages and layouts    |
+| `components/` | Presentation components       |
+| `config/`     | Application configuration     |
+| `features/`   | Domain-specific functionality |
+| `lib/`        | Shared utilities              |
+| `messages/`   | Translation resources         |
+| `types/`      | Shared TypeScript definitions |
+| `public/`     | Static assets                 |
+| `docs/`       | Technical documentation       |
+| `saves/`      | Design resources              |
 
 ## Architecture Principles
 

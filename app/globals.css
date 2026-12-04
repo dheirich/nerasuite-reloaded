@@ -7,6 +7,16 @@
   --brand-off-white: #f4f2ed;
   --brand-lime: #d4ff00;
 
+  /* Typography Tokens */
+  --type-display: clamp(3rem, 8vw, 7rem);
+  --type-heading-1: clamp(2.25rem, 5vw, 4.5rem);
+  --type-heading-2: clamp(1.75rem, 4vw, 3rem);
+  --type-heading-3: clamp(1.375rem, 3vw, 2rem);
+  --type-body: clamp(1rem, 2vw, 1.125rem);
+  --type-small: 0.875rem;
+  --type-label: 0.75rem;
+
+
   /* Semantic Tokens */
   --background: var(--brand-obsidian);
   --foreground: var(--brand-off-white);
@@ -28,5 +38,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), sans-serif;
 }

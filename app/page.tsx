@@ -7,7 +7,7 @@ export default function Home() {
           <h2 className="w-full rounded-2xl bg-surface flex items-center justify-center px-4 py-6">
             Surface Test
           </h2>
-          <button className="bg-accent text-accent-foreground w-full rounded-2xl px-4 py-6">
+          <button id="testButton" className="bg-accent text-accent-foreground w-full rounded-2xl px-4 py-6 font-mono">
             Accent Test
           </button>
         </div>

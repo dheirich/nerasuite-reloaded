@@ -11,22 +11,22 @@ The NeraSuite design token system establishes a centralized, consistent and main
 
 ## 2. Primitive Tokens
 
-| Token | Value |
-|---|---|
-| `--brand-obsidian` | `#0A0A0A` |
-| `--brand-graphite` | `#18181B` |
+| Token               | Value     |
+| ------------------- | --------- |
+| `--brand-obsidian`  | `#0A0A0A` |
+| `--brand-graphite`  | `#18181B` |
 | `--brand-off-white` | `#F4F2ED` |
-| `--brand-lime` | `#D4FF00` |
+| `--brand-lime`      | `#D4FF00` |
 
 ## 3. Semantic Tokens
 
-| Token | Reference | Purpose |
-|---|---|---|
-| `--background` | Obsidian | Application background |
-| `--foreground` | Off-White | Primary text |
-| `--surface` | Graphite | Component surfaces |
-| `--accent` | Electric Lime | Visual emphasis |
-| `--accent-foreground` | Obsidian | Text on accent surfaces |
+| Token                 | Reference     | Purpose                 |
+| --------------------- | ------------- | ----------------------- |
+| `--background`        | Obsidian      | Application background  |
+| `--foreground`        | Off-White     | Primary text            |
+| `--surface`           | Graphite      | Component surfaces      |
+| `--accent`            | Electric Lime | Visual emphasis         |
+| `--accent-foreground` | Obsidian      | Text on accent surfaces |
 
 ## 4. Tailwind CSS Integration
 

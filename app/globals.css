@@ -16,6 +16,11 @@
   --type-small: 0.875rem;
   --type-label: 0.75rem;
 
+  /* Line Height */
+  --line-display: 1.05;
+  --line-heading: 1.2;
+  --line-body: 1.6;
+  --line-label: 1.4;
 
   /* Semantic Tokens */
   --background: var(--brand-obsidian);
@@ -40,10 +45,15 @@
   --text-body: var(--type-body);
   --text-small: var(--type-small);
   --text-label: var(--type-label);
+  --leading-display: var(--line-display);
+  --leading-heading: var(--line-heading);
+  --leading-body: var(--line-body);
+  --leading-label: var(--line-label);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), sans-serif;
+  line-height: var(--line-body);
 }

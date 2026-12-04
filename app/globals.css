@@ -33,6 +33,13 @@
   --color-accent-foreground: var(--accent-foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --text-display: var(--type-display);
+  --text-heading-1: var(--type-heading-1);
+  --text-heading-2: var(--type-heading-2);
+  --text-heading-3: var(--type-heading-3);
+  --text-body: var(--type-body);
+  --text-small: var(--type-small);
+  --text-label: var(--type-label);
 }
 
 body {
